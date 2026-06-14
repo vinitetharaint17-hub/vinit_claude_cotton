@@ -1,0 +1,4 @@
+Id,Name,AccountType,AccountSubType,CurrentBalance,Active,Classification,Description
+1,Ministry Reimbursements,Income,NonProfitIncome,0.00,true,Revenue,Tracking ministry reimbursement requests
+2,Ministry Supplies,Expense,OtherBusinessExpenses,0.00,true,Expense,Sunday school and ministry supply purchases
+3,Checking,Bank,Checking,12000.00,true,Asset,Grace Community operating checking account

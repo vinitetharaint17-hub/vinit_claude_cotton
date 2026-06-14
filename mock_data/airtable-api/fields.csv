@@ -1,0 +1,5 @@
+tableId,id,name,type
+tblReviewPackets,fldPacket,Packet,singleLineText
+tblReviewPackets,fldStatus,Status,singleSelect
+tblReviewPackets,fldAmount,Amount,singleLineText
+tblReviewPackets,fldNotes,Notes,multilineText

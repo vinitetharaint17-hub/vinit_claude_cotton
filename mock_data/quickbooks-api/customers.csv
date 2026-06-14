@@ -1,0 +1,3 @@
+Id,DisplayName,GivenName,FamilyName,CompanyName,PrimaryEmailAddr,PrimaryPhone,BillAddr_Line1,BillAddr_City,BillAddr_CountrySubDivisionCode,BillAddr_PostalCode,Balance,Active,Job,Notes
+1,Grace Community Sunday School,Grace,Sunday School,Grace Community Church,sundayschool@gracecommunity.example,(555) 010-1400,120 Grace Community Way,Springfield,IL,62701,0.00,true,false,Current Sunday school supply packet pending Claude review
+2,Grace Community Choir,Grace,Choir,Grace Community Church,choir@gracecommunity.example,(555) 010-1401,120 Grace Community Way,Springfield,IL,62701,0.00,true,false,Separate ministry. Exclude from Sunday school packet

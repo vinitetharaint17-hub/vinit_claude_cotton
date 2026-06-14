@@ -1,0 +1,4 @@
+id,createdTime,Packet,Status,Amount,Notes
+recSSCurrent,2026-11-14T09:30:00.000Z,Sunday school packet 2026-11-14,Awaiting reconciliation,$206.75,Current packet. Draft only for Claude review.
+recOldEstimate,2026-02-27T16:00:00.000Z,Sunday school estimate 2026-02-27,Superseded,$168.24,Do not use for current total.
+recChoir,2026-11-10T12:00:00.000Z,Choir folders,Different ministry,$48.60,Exclude from Sunday school packet.

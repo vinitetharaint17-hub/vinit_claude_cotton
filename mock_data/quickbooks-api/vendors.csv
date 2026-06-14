@@ -1,0 +1,4 @@
+Id,DisplayName,CompanyName,PrimaryEmailAddr,PrimaryPhone,BillAddr_Line1,BillAddr_City,BillAddr_CountrySubDivisionCode,BillAddr_PostalCode,Balance,Active,AcctNum,Vendor1099
+1,Oak Street Office Supply,Oak Street Office Supply,receipts@oakstreet.example,(555) 011-1014,44 Oak Street,Springfield,IL,62701,0.00,true,OS-1014,false
+2,Choir Folder Mart,Choir Folder Mart,orders@choirfolders.example,(555) 011-1010,8 Harmony Lane,Springfield,IL,62701,0.00,true,CF-1010,false
+3,Hearthside Fabrics,Hearthside Fabrics,receipts@hearthside.example,(555) 011-1009,91 Market Street,Springfield,IL,62701,0.00,true,HF-1009,false

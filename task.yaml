@@ -1,0 +1,7 @@
+difficulty: hard
+modalities: [text, image, document]
+l1: operations_qa
+l2: document_receipt_processing
+task_type: document_receipt_reconciliation
+required_apis: [gmail, airtable, quickbooks, monday]
+distractor_apis: [mailchimp]

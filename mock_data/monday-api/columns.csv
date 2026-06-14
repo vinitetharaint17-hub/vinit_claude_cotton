@@ -1,0 +1,4 @@
+column_id,board_id,title,type,position
+status,board_ministry,Status,status,1
+amount,board_ministry,Amount,text,2
+note,board_ministry,Note,long_text,3

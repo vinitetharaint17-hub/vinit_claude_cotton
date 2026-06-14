@@ -1,0 +1,23 @@
+[
+  {
+    "Id": "4001",
+    "TxnDate": "2026-11-02",
+    "CustomerRef": {
+      "value": "2",
+      "name": "Grace Community Choir"
+    },
+    "TotalAmt": 42.1,
+    "Line": [
+      {
+        "LinkedTxn": [
+          {
+            "TxnId": "5001",
+            "TxnType": "Invoice"
+          }
+        ],
+        "Amount": 42.1
+      }
+    ],
+    "PrivateNote": "Unrelated historical payment."
+  }
+]

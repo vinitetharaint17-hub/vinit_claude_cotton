@@ -1,0 +1,39 @@
+[
+  {
+    "Id": "6001",
+    "DocNumber": "EST-2026-02-27",
+    "TxnDate": "2026-02-27",
+    "ExpirationDate": "2026-11-27",
+    "CustomerRef": {
+      "value": "1",
+      "name": "Grace Community Sunday School"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 168.24,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Superseded Sunday school estimate",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1",
+            "name": "Copy paper packs"
+          },
+          "UnitPrice": 84.12,
+          "Qty": 2
+        }
+      }
+    ],
+    "TotalAmt": 168.24,
+    "TxnStatus": "Closed",
+    "AcceptedDate": null,
+    "LinkedTxn": [],
+    "PrivateNote": "Old draft replaced by the 2026-11-14 packet. Do not use for current total.",
+    "MetaData": {
+      "CreateTime": "2026-02-27T16:00:00-05:00",
+      "LastUpdatedTime": "2026-11-14T09:00:00-05:00"
+    },
+    "SyncToken": "1"
+  }
+]

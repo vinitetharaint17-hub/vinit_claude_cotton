@@ -1,0 +1,28 @@
+[
+  {
+    "Id": "3001",
+    "DocNumber": "UTIL-2026-11",
+    "VendorRef": {
+      "value": "1",
+      "name": "Oak Street Office Supply"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-15",
+    "Line": [
+      {
+        "Amount": 42.1,
+        "Description": "Unrelated office utility allocation",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Ministry Supplies",
+            "value": "2"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 42.1,
+    "Balance": 0,
+    "Status": "Paid",
+    "PrivateNote": "Unrelated paid office bill. Not the Sunday school packet."
+  }
+]

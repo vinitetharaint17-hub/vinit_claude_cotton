@@ -1,0 +1,76 @@
+[
+  {
+    "Id": "7001",
+    "TxnDate": "2026-11-14",
+    "VendorRef": {
+      "value": "1",
+      "name": "Oak Street Office Supply"
+    },
+    "TotalAmt": 206.75,
+    "PaymentType": "Cash",
+    "PrivateNote": "Sunday school current packet. Pending Claude review. Not submitted or paid.",
+    "Line": [
+      {
+        "Description": "Copy paper packs",
+        "Amount": 130.95
+      },
+      {
+        "Description": "Crayon boxes",
+        "Amount": 23.2
+      },
+      {
+        "Description": "Glue stick packs",
+        "Amount": 18.6
+      },
+      {
+        "Description": "Name-label sheets",
+        "Amount": 15.0
+      },
+      {
+        "Description": "Poster board sheets",
+        "Amount": 19.0
+      }
+    ],
+    "MetaData": {
+      "CreateTime": "2026-11-14T09:45:00-05:00"
+    }
+  },
+  {
+    "Id": "7002",
+    "TxnDate": "2026-11-10",
+    "VendorRef": {
+      "value": "2",
+      "name": "Choir Folder Mart"
+    },
+    "TotalAmt": 48.6,
+    "PrivateNote": "Choir folders, not Sunday school.",
+    "Line": [
+      {
+        "Description": "Choir folders",
+        "Amount": 48.6
+      }
+    ],
+    "MetaData": {
+      "CreateTime": "2026-11-10T12:30:00-05:00"
+    }
+  },
+  {
+    "Id": "7003",
+    "TxnDate": "2026-11-09",
+    "VendorRef": {
+      "value": "3",
+      "name": "Hearthside Fabrics"
+    },
+    "TotalAmt": 37.92,
+    "PrivateNote": "Personal quilting circle fabric, not church reimbursement.",
+    "Line": [
+      {
+        "Description": "Quilting circle fabric",
+        "Amount": 37.92
+      }
+    ],
+    "MetaData": {
+      "CreateTime": "2026-11-09T15:20:00-05:00"
+    }
+  }
+]

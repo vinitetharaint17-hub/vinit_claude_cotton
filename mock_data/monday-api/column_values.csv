@@ -1,0 +1,5 @@
+item_id,column_id,text,value
+item_ss_review,status,Awaiting reconciliation,Awaiting reconciliation
+item_ss_review,amount,$206.75,$206.75
+item_ss_review,note,Draft only pending review,Draft only pending review
+item_newsletter,amount,$185.00,$185.00

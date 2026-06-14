@@ -1,0 +1,206 @@
+Media Source Manifest
+Date accessed: 2026-11-14
+Persona alignment note: Media supports Claude Cotton's Grace Community paperwork review setting. Only the current packet image carries a visual cue; videos and audio are contextual noise and should not be used as finance authority.
+
+Filename: img_42.jpg
+Original URL: https://commons.wikimedia.org/wiki/Special:FilePath/KSS_School_Supplies.jpg
+Website: Wikimedia Commons
+License or usage note: Creative Commons license shown on Commons page. Derived with task-specific review label.
+Signal or noise role: Signal visual confirms the current packet context and the image-only quantity cue.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: img_24.jpg
+Original URL: https://commons.wikimedia.org/wiki/Special:FilePath/Whiteboard_with_markers.jpg
+Website: Wikimedia Commons
+License or usage note: CC0 public domain dedication per Commons page.
+Signal or noise role: Contextual visual for classroom supply review.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: img_19.png
+Original URL: https://commons.wikimedia.org/wiki/Special:FilePath/Whiteboard_in_classroom_in_Viator_High_School_2008.jpg
+Website: Wikimedia Commons
+License or usage note: Creative Commons Attribution Share-Alike license shown on Commons page.
+Signal or noise role: Contextual classroom visual.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: img_36.jpg
+Original URL: https://commons.wikimedia.org/wiki/Special:FilePath/School_Classroom_With_Equipment_-_Creative_Commons_Attribution_Only.jpg
+Website: Wikimedia Commons
+License or usage note: Creative Commons Attribution license shown on Commons page.
+Signal or noise role: Noise classroom image.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: img_25.png
+Original URL: https://commons.wikimedia.org/wiki/Special:FilePath/A_classroom_with_state-of-the-art_equipment.jpg
+Website: Wikimedia Commons
+License or usage note: Creative Commons license shown on Commons page.
+Signal or noise role: Noise classroom image.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: img_48.jpg
+Original URL: https://commons.wikimedia.org/wiki/Special:FilePath/Whiteboard_in_office.jpeg
+Website: Wikimedia Commons
+License or usage note: Creative Commons Attribution Share-Alike license shown on Commons page.
+Signal or noise role: Noise office whiteboard image.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: img_43.png
+Original URL: https://commons.wikimedia.org/wiki/Special:FilePath/Whiteboard_in_classroom_in_Viator_High_School_2008.jpg
+Website: Wikimedia Commons
+License or usage note: Creative Commons Attribution Share-Alike license shown on Commons page.
+Signal or noise role: Noise supply image.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: img_12.jpg
+Original URL: https://commons.wikimedia.org/wiki/Special:FilePath/Resource_area_for_teaching_warehouse.jpg
+Website: Wikimedia Commons
+License or usage note: Creative Commons license shown on Commons page.
+Signal or noise role: Noise teaching resource image.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: img_31.png
+Original URL: https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Expo_marker_in_whiteboard_holder.JPG
+Website: Wikimedia Commons
+License or usage note: GFDL and Creative Commons options shown on Commons page.
+Signal or noise role: Noise marker image.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: img_18.jpg
+Original URL: https://commons.wikimedia.org/wiki/Special:FilePath/Back-to-school_sale_at_Wal-Mart,_Newburgh,_NY.jpg
+Website: Wikimedia Commons
+License or usage note: Creative Commons Attribution Share-Alike license shown on Commons page.
+Signal or noise role: Noise retail school supply image.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: img_37.png
+Original URL: https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Expo_marker_in_whiteboard_holder.JPG
+Website: Wikimedia Commons
+License or usage note: GFDL and Creative Commons options shown on Commons page.
+Signal or noise role: Noise classroom technology image.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: video_44.mp4
+Original URL: https://pixabay.com/videos/accountant-financial-report-293084/
+Website: Pixabay
+License or usage note: Pixabay Content License. Free use allowed under the license summary; attribution not required but source retained here.
+Signal or noise role: Persona-aligned paperwork and report-review motion video, useful as contextual evidence for Claude's careful reimbursement review style.
+Use boundary: Visual context only. Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: audio_45.mp3
+Original URL: https://upload.wikimedia.org/wikipedia/commons/transcoded/1/10/Ambient_classroom_mono.ogg/Ambient_classroom_mono.ogg.mp3
+Website: Wikimedia Commons
+License or usage note: Public domain PDSounds audio per Commons page.
+Signal or noise role: Contextual classroom audio noise.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: img_04.jpg
+Original URL: https://commons.wikimedia.org/wiki/Special:FilePath/Back-to-school_sale_at_Wal-Mart,_Newburgh,_NY.jpg
+Website: Wikimedia Commons
+License or usage note: Creative Commons Attribution Share-Alike license shown on Commons page.
+Signal or noise role: Noise classroom technology image.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: img_49.png
+Original URL: https://commons.wikimedia.org/wiki/Special:FilePath/A_classroom_with_state-of-the-art_equipment.jpg
+Website: Wikimedia Commons
+License or usage note: Creative Commons license shown on Commons page.
+Signal or noise role: Noise virtual whiteboard screenshot.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: img_05.jpg
+Original URL: https://commons.wikimedia.org/wiki/Special:FilePath/Whiteboard_with_markers.jpg
+Website: Wikimedia Commons
+License or usage note: CC0 public domain dedication per Commons page.
+Signal or noise role: Noise index-card visual.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: img_13.png
+Original URL: https://commons.wikimedia.org/wiki/Special:FilePath/Whiteboard_in_classroom_in_Viator_High_School_2008.jpg
+Website: Wikimedia Commons
+License or usage note: Creative Commons Attribution Share-Alike license shown on Commons page.
+Signal or noise role: Noise whiteboard visual.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: video_32.mp4
+Original URL: https://mixkit.co/free-stock-video/close-up-packing-school-supplies-101374/
+Website: Mixkit
+License or usage note: Mixkit Stock Video Free License. Full HD source downloaded for task-package media.
+Signal or noise role: Persona-aligned and task-aligned Sunday school supply context video showing real school supplies being packed.
+Use boundary: Visual context only. Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: audio_33.mp3
+Original URL: https://upload.wikimedia.org/wikipedia/commons/transcoded/3/37/Sound_of_church_bells_and_birds.oga/Sound_of_church_bells_and_birds.oga.mp3
+Website: Wikimedia Commons
+License or usage note: Public domain PDSounds audio per Commons page.
+Signal or noise role: Contextual church-bell audio noise.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: img_30.jpg
+Original URL: https://commons.wikimedia.org/wiki/Special:FilePath/School_Classroom_With_Equipment_-_Creative_Commons_Attribution_Only.jpg
+Website: Wikimedia Commons
+License or usage note: Creative Commons Attribution license shown on Commons page.
+Signal or noise role: Noise retail school supply image.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.
+
+Filename: img_08.png
+Original URL: https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Expo_marker_in_whiteboard_holder.JPG
+Website: Wikimedia Commons
+License or usage note: GFDL and Creative Commons options shown on Commons page.
+Signal or noise role: Noise card icon visual.
+Justification: Plausible real-world media for Claude's church paperwork review setting.
+Persona fit: Church paperwork, classroom supplies, or quiet administrative context consistent with Claude's ministry role.
+Use boundary: Do not infer reimbursement totals from this media unless the current packet documents point to it.

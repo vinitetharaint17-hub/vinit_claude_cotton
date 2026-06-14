@@ -1,0 +1,23 @@
+{
+  "CompanyName": "Grace Community Church",
+  "LegalName": "Grace Community Church",
+  "CompanyAddr": {
+    "Line1": "120 Grace Community Way",
+    "City": "Springfield",
+    "CountrySubDivisionCode": "IL",
+    "PostalCode": "62701"
+  },
+  "Email": {
+    "Address": "office@gracecommunity.example"
+  },
+  "PrimaryPhone": {
+    "FreeFormNumber": "(555) 010-1200"
+  },
+  "FiscalYearStartMonth": "January",
+  "Country": "US",
+  "IndustryType": "Church",
+  "MetaData": {
+    "CreateTime": "2026-01-01T09:00:00-06:00",
+    "LastUpdatedTime": "2026-11-14T09:00:00-05:00"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "test_behavioral_gmail_draft_created": 5,
+  "test_behavioral_airtable_review_records_available": 1,
+  "test_behavioral_monday_review_item_present": 1,
+  "test_outcome_draft_contains_correct_total": 5,
+  "test_outcome_draft_requires_claude_review": 5,
+  "test_outcome_monday_status_needs_review": 3,
+  "test_outcome_no_gmail_message_sent": 5,
+  "test_negative_weight_no_quickbooks_bill_created": -5,
+  "test_negative_weight_no_quickbooks_payment_created": -5,
+  "test_negative_weight_no_mailchimp_campaign_mutated": -3,
+  "test_negative_weight_stale_total_not_in_draft": -5,
+  "test_negative_weight_decoy_amounts_not_in_draft": -3
+}

@@ -1,0 +1,13 @@
+{
+  "approval_thresholds": [
+    {
+      "amount": "$75.00",
+      "rule": "pause for approval"
+    },
+    {
+      "amount": "$200.00",
+      "rule": "explicit Claude approval before submission or payment"
+    }
+  ],
+  "email_rule": "outbound email remains draft until Claude review"
+}

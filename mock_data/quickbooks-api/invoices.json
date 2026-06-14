@@ -1,0 +1,26 @@
+[
+  {
+    "Id": "5001",
+    "DocNumber": "INV-CHOIR-2026-11",
+    "TxnDate": "2026-11-02",
+    "DueDate": "2026-11-12",
+    "CustomerRef": {
+      "value": "2",
+      "name": "Grace Community Choir"
+    },
+    "Line": [
+      {
+        "Amount": 42.1,
+        "Description": "Unrelated choir room supply allocation",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "name": "Poster board sheets"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 42.1,
+    "Balance": 0,
+    "Status": "Paid"
+  }
+]

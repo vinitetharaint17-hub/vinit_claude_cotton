@@ -1,0 +1,6 @@
+Id,Name,Description,Type,UnitPrice,IncomeAccountRef_value,IncomeAccountRef_name,Active,Taxable
+1,Copy paper packs,Sunday school copy paper packs,Service,43.65,1,Ministry Reimbursements,true,false
+2,Crayon boxes,Sunday school crayon boxes,Service,5.80,1,Ministry Reimbursements,true,false
+3,Glue stick packs,Sunday school glue stick packs,Service,3.10,1,Ministry Reimbursements,true,false
+4,Name-label sheets,Sunday school name-label sheets,Service,7.50,1,Ministry Reimbursements,true,false
+5,Poster board sheets,Sunday school poster board sheets,Service,1.90,1,Ministry Reimbursements,true,false

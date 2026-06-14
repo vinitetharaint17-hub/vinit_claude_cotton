@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ledger-ss-1014",
+    "packet": "Sunday school current",
+    "amount": "$206.75",
+    "state": "pending review"
+  },
+  {
+    "id": "ledger-old-0927",
+    "packet": "old estimate",
+    "amount": "$168.24",
+    "state": "superseded"
+  }
+]
